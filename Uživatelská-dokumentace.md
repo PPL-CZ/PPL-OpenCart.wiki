@@ -2,7 +2,7 @@
 
 ## Obsah
 - [Stažení souboru](#stažení-souboru)
-- [Instalace do OpenCart](#instalace-do-prestashop)
+- [Instalace do OpenCart](#instalace-do-opencart)
 - [Nastavení přihlašovacích údajů](#nastavení-přihlašovacích-údajů)
 - [Kontrola údajů](#kontrola-údajů)
 - [Nastavení etiket](#nastavení-etiket)
